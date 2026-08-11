@@ -109,8 +109,8 @@ body {
 
 .close-btn {
     cursor: pointer;
-    width: 50px;
-    height: 50px;
+    width: 60px;
+    height: 60px;
     /* right: 20px;
     top: 20px;
     border: 2px solid white;
@@ -120,8 +120,8 @@ body {
     transform: scale(.5);
     color: white; */
     background-color:transparent;
-    border: 5px solid white;
-    margin-right: 20px;
+    border: 2px solid white;
+    margin-right: 30px;
     border-radius: 3em;
     margin-top: 30px;
     
@@ -201,7 +201,8 @@ body {
 }
 
 .divpop {
-    display: flex;
+    display: none;
+
     /* border-style: solid; */
     /* margin-bottom: 10px;
     border-width: 10px; */
@@ -314,4 +315,10 @@ input:checked + .slider {
 
 input:checked + .slider::before {
 transform: translateX(24px);
+}
+.svgbtn{
+     fill: white;
+     width: 45px;
+     height: 45px;
+     /* margin-right: 10px; */
 }

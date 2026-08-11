@@ -22,12 +22,24 @@ const popup = document.getElementById("popup");
 const popupContent = document.getElementById("popup-content");
 const toggle = document.getElementById("toggleBtn");
 const divpop = document.getElementById("divpop");
+const maxInput =document.getElementById("max-input");
 
 let number = 0;
+let max=0;
+let isMaxEnable=false;
 
 
 plus.addEventListener("click", () => {
-    number++;
+    
+    if(isMaxEnable){
+        if(number<max){
+            number++;
+        }else{
+            alert("limit is reached")
+        }
+    }else{
+        number++;
+    }
     count.textContent = number;
     minus.classList = "minus"
     count.style.marginLeft = 0;
@@ -209,10 +221,19 @@ toggle.addEventListener("change", () => {
     // console.log(toggle.checked);
     if (toggle.checked == true) {
         divpop.style.display = "flex";
+        isMaxEnable=true;
 
     } else {
         divpop.style.display = "none";
+         isMaxEnable=false;
 
     }
 });
+maxInput.addEventListener("change",(e) =>{
+    let value=e.target.value;
+    if(value>0){
+        max=value;
+
+    }
+})
 
